@@ -1,8 +1,8 @@
-const CACHE_NAME = "xyreath-v1";
+const CACHE_NAME = "xyreath-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
-  "./app.jsx",
+  "./app.compiled.js",
   "./manifest.json",
 ];
 
